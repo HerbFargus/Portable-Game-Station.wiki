@@ -1,6 +1,6 @@
 # RetroArch 1.0.0.2 Stable
 
-Console            | Core1 | Rom Folder | BIOS |
+Console            | Core | Rom Folder | BIOS |
 | :---:            | :---: | :---: | --- |
 | **Atari 2600**   | stella_libretro.dll| atari2600|
 | **Atari Lynx**   | handy_libretro.dll| atarilynx|
