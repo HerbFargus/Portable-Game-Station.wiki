@@ -3,7 +3,7 @@
 Console            | Core | Rom Folder | BIOS |
 | :---:            | :---: | :---: | --- |
 | **Atari 2600**   | stella_libretro.dll| atari2600|
-| **Atari Lynx**   | handy_libretro.dll| atarilynx|
+| **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
 |**Super Nintendo**| bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_libretro.dll, snes9x_next_libretro.dll| snes|  
 | **Nintendo 64**  |mupen64plus_libretro.dll| n64 |
 |**Nintendo DS**   | desmume_libretro-future.dll, desmume_libretro.dll| nds |
