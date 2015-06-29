@@ -4,7 +4,7 @@
 _MAME stands for Multiple Arcade Machine Emulator. MAME can emulate thousands of games that otherwise would have been lost in the ash-heaps of history._
 
 ***
-## Emulator: [imame4all-libretro](https://github.com/libretro/imame4all-libretro)
+## Emulators: [mame-libretro](https://github.com/libretro/mame), [imame4all-libretro](https://github.com/libretro/imame4all-libretro), [mame2010-libretro](https://github.com/libretro/mame2010-libretro), [mame2003-libretro](https://github.com/libretro/mame2003-libretro)
 
 ## es_systems.cfg
 ```
