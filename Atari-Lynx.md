@@ -23,6 +23,15 @@ Place your Lynx ROMS in:
 ```shell
 .emulationstation\roms\atarilynx
 ```
+
+## BIOS
+
+The BIOS file necessary is called: **lynxboot.img** 
+
+Place your the lynxboot.img file in 
+```
+\.emulationstation\systems\retroarch\bios
+```
 ## Controls
 
 ![atari_lynx](https://cloud.githubusercontent.com/assets/10035308/8176465/8d4a4c74-13b8-11e5-9956-c059ac3fc9e1.png)
