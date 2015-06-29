@@ -8,7 +8,7 @@ Console            | Core | Rom Folder | BIOS |
 | **Gameboy Color** |gambatte_libretro.dll| gc|
 | **Gameboy Advance** | vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll| gba| gba_bios.bin|
 | **MAME**         |mame_libretro.dll| mame|
-| **Neo Geo**      | fb_alpha_libretro.dll| fba|
+| **Neo Geo**      | fb_alpha_libretro.dll| fba| neogeo.zip
 | **Neo Geo Pocket** |mednafen_ngp_libretro.dll| ngp|
 | **Nintendo 64**  |mupen64plus_libretro.dll| n64 |
 | **Nintendo DS**   | desmume_libretro-future.dll, desmume_libretro.dll| nds |
