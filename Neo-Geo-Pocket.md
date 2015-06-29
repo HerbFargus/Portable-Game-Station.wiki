@@ -13,7 +13,7 @@ The Neo Geo Pocket was a handheld video game system released by SNK in 1998.
 	<name>ngp</name>
 	<fullname>Neo Geo Pocket</fullname>
 	<path>~/.emulationstation/roms/ngp</path>
-	<extension>.nes .NES</extension>
+	<extension>.ngp .ngc</extension>
 	<command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\mednafen_ngp_libretro.dll "%ROM_RAW%"</command>
 	<platform>ngp</platform>
 	<theme>ngp</theme>	
