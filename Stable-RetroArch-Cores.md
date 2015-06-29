@@ -6,7 +6,7 @@ Console            | Core | Rom Folder | BIOS |
 | **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
 | **Gameboy**      |gambatte_libretro.dll| gb|
 | **Gameboy Color** |gambatte_libretro.dll| gc|
-| **Gameboy Advance** | vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll| gba|
+| **Gameboy Advance** | vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll| gba| gba_bios.bin|
 | **MAME**         |mame_libretro.dll| mame|
 | **Neo Geo**      | fb_alpha_libretro.dll| fba|
 | **Neo Geo Pocket** |mednafen_ngp_libretro.dll| ngp|
