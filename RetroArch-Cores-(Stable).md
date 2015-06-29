@@ -15,7 +15,7 @@ Console            | Core | Rom Folder | BIOS |
 | **Nintendo Entertainment System**| fceumm_libretro.dll, nestopia_libretro.dll, quicknes_libretro.dll| nes |
 | **PC**           | dosbox_libretro.dll| pc |
 | **PC Engine/TurboGrafx** |mednafen_pce_fast_libretro.dll| pcengine | syscard3.pce|
-| **PlayStation 1** |mednafen_psx_libretro.dll| psx|
+| **PlayStation 1** |mednafen_psx_libretro.dll| psx| scph5500.bin, scph5501.bin, scph5502.bin
 | **Scummvm**      | scummvm_libretro.dll| scummvm|
 | **Sega Genesis/Megadrive** | genesis_plus_gx_libretro.dll, picodrive_libretro.dll | megadrive or genesis|
 | **Super Nintendo**| bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_libretro.dll, snes9x_next_libretro.dll| snes|  
