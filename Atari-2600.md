@@ -2,7 +2,7 @@
 ***
 _The Atari 2600 was a home video game console released by Atari in 1977_
 ***
-## Emulators: [Stella](http://stella.sourceforge.net/), [stella-libretro](https://github.com/libretro/stella-libretro), [z26](http://www.whimsey.com/z26/z26.html)
+## Emulators: [stella-libretro](https://github.com/libretro/stella-libretro), [Stella](http://stella.sourceforge.net/), [z26](http://www.whimsey.com/z26/z26.html)
 
 ## es_systems.cfg
 
