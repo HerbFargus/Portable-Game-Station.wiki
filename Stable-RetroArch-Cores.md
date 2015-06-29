@@ -4,22 +4,22 @@ Console            | Core | Rom Folder | BIOS |
 | :---:            | :---: | :---: | --- |
 | **Atari 2600**   | stella_libretro.dll| atari2600|
 | **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
-|**Super Nintendo**| bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_libretro.dll, snes9x_next_libretro.dll| snes|  
-| **Nintendo 64**  |mupen64plus_libretro.dll| n64 |
-|**Nintendo DS**   | desmume_libretro-future.dll, desmume_libretro.dll| nds |
-| **Nintendo Entertainment System**| fceumm_libretro.dll, nestopia_libretro.dll, quicknes_libretro.dll| nes |
-| **PC**           | dosbox_libretro.dll| pc |
-| **PC Engine/TurboGrafx** |mednafen_pce_fast_libretro.dll| pcengine |
-| **Neo Geo**      | fb_alpha_libretro.dll| fba|
-| **Neo Geo Pocket** |mednafen_ngp_libretro.dll| ngp|
 | **Gameboy**      |gambatte_libretro.dll| gb|
 | **Gameboy Color** |gambatte_libretro.dll| gc|
 | **Gameboy Advance** | vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll| gba|
 | **MAME**         |mame_libretro.dll| mame|
+| **Neo Geo**      | fb_alpha_libretro.dll| fba|
+| **Neo Geo Pocket** |mednafen_ngp_libretro.dll| ngp|
+| **Nintendo 64**  |mupen64plus_libretro.dll| n64 |
+| **Nintendo DS**   | desmume_libretro-future.dll, desmume_libretro.dll| nds |
+| **Nintendo Entertainment System**| fceumm_libretro.dll, nestopia_libretro.dll, quicknes_libretro.dll| nes |
+| **PC**           | dosbox_libretro.dll| pc |
+| **PC Engine/TurboGrafx** |mednafen_pce_fast_libretro.dll| pcengine |
 | **PlayStation 1** |mednafen_psx_libretro.dll| psx|
-| **Sega Genesis/Megadrive** | genesis_plus_gx_libretro.dll, picodrive_libretro.dll | megadrive or genesis|
-| **Nintendo Virtualboy** | mednafen_vb_libretro.dll| vb|
 | **Scummvm**      | scummvm_libretro.dll| scummvm|
+| **Sega Genesis/Megadrive** | genesis_plus_gx_libretro.dll, picodrive_libretro.dll | megadrive or genesis|
+| **Super Nintendo**| bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_libretro.dll, snes9x_next_libretro.dll| snes|  
+| **Nintendo Virtualboy** | mednafen_vb_libretro.dll| vb|
 | **Wonderswan**   |mednafen_wswan_libretro.dll| wonderswan|
 
 Other Misc. Cores
