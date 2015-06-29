@@ -4,7 +4,7 @@
 _The PlayStation 1 is a 5th generation video game console released by Sony in 1994._
 
 ***
-## Emulators: [libretro-pcsx-rearmed](https://github.com/libretro/pcsx_rearmed), [pcsx-rearmed](https://github.com/notaz/pcsx_rearmed)
+## Emulators: [mednafen_psx_libretro](https://github.com/libretro/mednafen-psx-libretro), [libretro-pcsx-rearmed](https://github.com/libretro/pcsx_rearmed), [pcsx-rearmed](https://github.com/notaz/pcsx_rearmed)
 
 ## es_systems.cfg
 ```
