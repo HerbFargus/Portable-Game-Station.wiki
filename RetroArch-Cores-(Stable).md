@@ -8,6 +8,7 @@ Console            | Core | Rom Folder | BIOS |
 | **Atari 7800**   | prosystem_libretro.dll | atari7800 | 
 | **Atari 800**    | hatari_libretro.dll   | atari800| ATARIXL.ROM. ATARIBAS.ROM, ATARIOSA.ROM, ATARIOSB.ROM
 | **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
+| **Atari Jaguar** | virtualjaguar_libretro.dll| atarijaguar |
 | **Gameboy**      |gambatte_libretro.dll| gb|
 | **Gameboy Color** |gambatte_libretro.dll| gc|
 | **Gameboy Advance** | vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll| gba| gba_bios.bin|
