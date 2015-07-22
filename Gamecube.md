@@ -1,5 +1,4 @@
-[Gamecube](http://img1.wikia.nocookie.net/__cb20130127051142/logopedia/images/6/6d/Gamecube_logo.png)
-
+![Gamecube](http://img1.wikia.nocookie.net/__cb20130127051142/logopedia/images/6/6d/Gamecube_logo.png)
 ***
 _The Nintendo Gamecube is a home video game system that was released by Nintendo in 2001._
 
