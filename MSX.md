@@ -24,7 +24,9 @@ KANJI.ROM	| Kanji Font
 
 see here: http://fms.komkon.org/fMSX/
 
-For Bluemsx you need the **Machines** and **Databases** folders- you get them by downloading the full zip file from here http://www.bluemsx.com/ and copying them over.
+For Bluemsx:
+
+You need the **Machines** and **Databases** folders- you get them by downloading the full zip file from here http://www.bluemsx.com/ and copying them over.
 
 Place your bios files/folders in
 ```
