@@ -24,7 +24,7 @@ Acceptable File Extensions: **.gg**
 
 Place your ROMs for  in
 ```
-/home/pi/RetroPie/roms/gamegear
+\.emulationstation\roms\gamegear
 ```
 
 ## Controls
