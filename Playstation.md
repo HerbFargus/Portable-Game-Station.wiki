@@ -12,7 +12,7 @@ _The PlayStation 1 is a 5th generation video game console released by Sony in 19
 	<name>psx</name>
 	<fullname>Playstation</fullname>
 	<path>~\.emulationstation\roms\psx</path>
-	<extension>.bin .cue .cbn .img .m3u .mdf .pbp .toc .z .znx .BIN .CUE .CBN .IMG .M3U .MDF .PBP .TOC .Z .ZNX</extension>
+	<extension>.bin .cue .BIN .CUE</extension>
 	<command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\mednafen_psx_libretro.dll "%ROM_RAW%"</command>
 	<platform>psx</platform>
 	<theme>psx</theme>	
@@ -35,7 +35,17 @@ Place scph5500.bin, scph5501.bin, scph5502.bin in
 ```
 \.emulationstation\systems\retroarch\bios
 ```
+(you can rename scph1001.bin and scph1002.bin to scph5501.bin, scph5502.bin respectively if you don't have scph5501.bin, scph5502.bin.
 See table at the bottom for alternative BIOS options that may or may not work.
+
+Creating a cue file:
+
+```
+FILE "Castlevania.BIN" BINARY
+TRACK 01 MODE2/2352
+INDEX 01 00:00:00
+```
+then save it as Castlevania.cue - of course you'll modify it for each game as needed. Make sure the file names are EXACT- case and everything.
 
 ## Controls
 
