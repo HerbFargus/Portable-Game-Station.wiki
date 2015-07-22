@@ -4,6 +4,19 @@ _The Atari 7800 was a video game console released by Atari in 1986._
 ***
 ## Emulator: [Prosystem-libretro](https://github.com/libretro/prosystem-libretro)
 
+## es_systems.cfg
+```
+  <system>
+    <name>atari7800</name>
+    <fullname>Atari 7800 ProSystem</fullname>
+    <path>~/.emulationstation/roms/atari7800</path>
+    <extension>.a78 .bin .A78 .BIN</extension>
+    <command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\prosystem_libretro.dll "%ROM_RAW%"</command>
+    <platform>atari7800</platform>
+    <theme>atari7800</theme>
+  </system>
+```
+
 ## ROMS
 Accepted File Extensions: **.a78 .bin**
 
