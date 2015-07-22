@@ -4,6 +4,19 @@ _Final Burn Alpha is a Multiple Arcade Emulator most popular for emulating Neo-G
 ***
 ## Emulator: [fba-libretro](https://github.com/libretro/fba-libretro)
 
+## es_systems.cfg
+```
+ <system>
+    <name>fba</name>
+    <fullname>Final Burn Alpha</fullname>
+    <path>~/.emulationstation/roms/fba</path>
+    <extension>.fba .zip .FBA .ZIP</extension>
+    <command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\fb_alpha_libretro.dll "%ROM_RAW%"</command>
+    <platform>arcade</platform>
+    <theme>fba</theme>
+  </system>
+```
+
 ## ROMS
 
 Accepted File Extensions: **.zip**
@@ -17,7 +30,7 @@ Romset Used: FBA **0.2.97.30** which is based on MAME 0.154 (Jul 2014)
 
 Total Games Emulated: 3369 (includes clones etc..)
  
-For RetroPie 3.0 FBA-Libretro place your ROMS in
+Place your fba ROMS in
 ```shell
 \.emulationstation\roms\neogeo
 ```
