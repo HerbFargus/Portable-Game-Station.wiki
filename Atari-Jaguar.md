@@ -5,7 +5,7 @@ _The Atari Jaguar was the first 64 bit video game console released in 1993. It w
 
 ***
 
-## Emulator: [virtualjaguar-libretro](https://github.com/libretro/virtualjaguar-libretro) (Experimental)
+## Emulator: [virtualjaguar-libretro](https://github.com/libretro/virtualjaguar-libretro)
 
 ## es_systems.cfg
 
