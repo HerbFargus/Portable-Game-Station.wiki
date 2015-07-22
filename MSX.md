@@ -5,6 +5,26 @@ _The MSX was a personal computer released by Microsoft in 1983._
 ***
 ## Emulator: [fmsx-libretro](https://github.com/libretro/fmsx-libretro), [bluemsx-libretro](https://github.com/libretro/blueMSX-libretro)
 
+## es_systems.cfg
+```
+<system>
+    <name>msx</name>
+    <fullname>MSX</fullname>
+    <path>~/.emulationstation/roms/msx</path>
+    <extension>.rom .mx1 .mx2 .col .dsk .ROM .MX1 .MX2 .COL .DSK</extension>
+    <command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\fmsx_libretro.dll "%ROM_RAW%"</command>
+    <platform>msx</platform>
+    <theme>msx</theme>
+  </system>
+```
+
+## ROMS
+Accepted File Extensions: **.rom .mx1 .mx2 .col .dsk**
+
+Place your MSX ROMs in
+```
+/home/pi/RetroPie/roms/msx
+```
 ## BIOS
 
 For FMSX:
@@ -31,14 +51,6 @@ You need the **Machines** and **Databases** folders- you get them by downloading
 Place your bios files/folders in
 ```
 \.emulationstation\systems\retroarch\bios
-```
-
-## ROMS
-Accepted File Extensions: **.rom .mx1 .mx2 .col .dsk**
-
-Place your MSX ROMs in
-```
-/home/pi/RetroPie/roms/msx
 ```
 
 ## Controls
