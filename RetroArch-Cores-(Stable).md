@@ -2,7 +2,7 @@
 
 Console            | Core | Rom Folder | BIOS |
 | :---:            | :---: | :---: | --- |
-| **3do            | 4do_libretro.dll |3do| panafz10.bin
+| **3do**            | 4do_libretro.dll |3do| panafz10.bin
 | **Atari 2600**   | stella_libretro.dll| atari2600|
 | **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
 | **Gameboy**      |gambatte_libretro.dll| gb|
