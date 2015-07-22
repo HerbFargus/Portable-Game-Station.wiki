@@ -7,8 +7,8 @@ Console            | Core | Rom Folder | BIOS |
 | **Atari 5200**   | hatari_libretro.dll | atari5200 | 5200.rom
 | **Atari 7800**   | prosystem_libretro.dll | atari7800 | 
 | **Atari 800**    | hatari_libretro.dll   | atari800| ATARIXL.ROM. ATARIBAS.ROM, ATARIOSA.ROM, ATARIOSB.ROM
-| **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
 | **Atari Jaguar** | virtualjaguar_libretro.dll| atarijaguar |
+| **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
 | **Gameboy**      |gambatte_libretro.dll| gb|
 | **Gameboy Color** |gambatte_libretro.dll| gc|
 | **Gameboy Advance** | vbam_libretro.dll, vba_next_libretro.dll, mednafen_gba_libretro.dll| gba| gba_bios.bin|
@@ -35,6 +35,7 @@ Console            | Core | Rom Folder | BIOS |
 | **Videopac/Odyssey2** |o2em_libretro.dll| videopac | o2rom.bin  
 | **Nintendo Virtualboy** | mednafen_vb_libretro.dll| vb|
 | **Wonderswan**   |mednafen_wswan_libretro.dll| wonderswan|
+| **ZXspectrum**   |fuse_libretro.dll| zxspectrum
 
 Other Misc. Cores
 * 3dengine_libretro.dll
