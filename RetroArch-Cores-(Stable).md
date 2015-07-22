@@ -20,6 +20,9 @@ Console            | Core | Rom Folder | BIOS |
 | **PlayStation 1** |mednafen_psx_libretro.dll| psx| scph5500.bin, scph5501.bin, scph5502.bin
 | **Scummvm**      | scummvm_libretro.dll| scummvm|
 | **Sega Genesis/Megadrive** | genesis_plus_gx_libretro.dll, picodrive_libretro.dll | megadrive or genesis|
+| **Sega 32X**| picodrive_libretro.dll | sega32x
+| **Sega CD**| picodrive_libretro.dll | segacd | us_scd1_9210.bin
+| **Sega Mastersystem**| picodrive_libretro.dll | mastersystem
 | **Super Nintendo**| bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_libretro.dll, snes9x_next_libretro.dll| snes|
 | **Videopac/Odyssey2** |o2em_libretro.dll| videopac | o2rom.bin  
 | **Nintendo Virtualboy** | mednafen_vb_libretro.dll| vb|
