@@ -4,6 +4,9 @@ Console            | Core | Rom Folder | BIOS |
 | :---:            | :---: | :---: | --- |
 | **3do**            | 4do_libretro.dll |3do| panafz10.bin
 | **Atari 2600**   | stella_libretro.dll| atari2600|
+| **Atari 5200**   | hatari_libretro.dll | atari5200 | 5200.rom
+| **Atari 7800**   | prosystem_libretro.dll | atari7800 | 
+| **Atari 800**    | hatari_libretro.dll   |ATARIXL.ROM. ATARIBAS.ROM, ATARIOSA.ROM, ATARIOSB.ROM
 | **Atari Lynx**   | handy_libretro.dll| atarilynx| lynxboot.img|
 | **Gameboy**      |gambatte_libretro.dll| gb|
 | **Gameboy Color** |gambatte_libretro.dll| gc|
