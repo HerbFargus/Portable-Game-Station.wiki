@@ -1,4 +1,4 @@
-# RetroArch 1.0.0.2 Stable
+# RetroArch 1.2.2 Stable
 
 Console            | Core | Rom Folder | BIOS |
 | :---:            | :---: | :---: | --- |
@@ -14,7 +14,8 @@ Console            | Core | Rom Folder | BIOS |
 | **Nintendo DS**   | desmume_libretro-future.dll, desmume_libretro.dll| nds |
 | **Nintendo Entertainment System**| fceumm_libretro.dll, nestopia_libretro.dll, quicknes_libretro.dll| nes |
 | **PC**           | dosbox_libretro.dll| pc |
-| **PC Engine/TurboGrafx** |mednafen_pce_fast_libretro.dll| pcengine | syscard3.pce|
+| **PC Engine/TurboGrafx** |mednafen_pce_fast_libretro.dll, mednafen_supergrafx_libretro.dll| pcengine | syscard3.pce|
+| **PC-FX**        |mednafen_pcfx_libretro.dll| pcfx | pcfx.rom
 | **PlayStation 1** |mednafen_psx_libretro.dll| psx| scph5500.bin, scph5501.bin, scph5502.bin
 | **Scummvm**      | scummvm_libretro.dll| scummvm|
 | **Sega Genesis/Megadrive** | genesis_plus_gx_libretro.dll, picodrive_libretro.dll | megadrive or genesis|
@@ -37,4 +38,3 @@ Other Misc. Cores
 * scenewalker_libretro.dll
 * tgbdual_libretro.dll
 * tyrquake_libretro.dll
-
