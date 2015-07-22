@@ -23,7 +23,7 @@ Accepted File Extensions: **.smd .bin .md .iso**
 
 Place your Sega CD ROMS (.bin AND .cue) in
 ```
-/.emulationstation/roms/segacd
+\.emulationstation\roms\segacd
 ```
 
 If you don't have the corresponding .cue file in the same folder as your .bin file, your game may not have sound.
