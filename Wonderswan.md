@@ -26,7 +26,7 @@ Accepted File Extensions **.ws .wsc**
 
 Place your WonderSwan ROMs in
 ```
-/home/pi/RetroPie/roms/wonderswan
+\.emulationstation\roms\wonderswan
 ```
 
 ## Controls
