@@ -13,7 +13,7 @@ The Nintendo DS is a handheld video game console that was released by Nintendo i
 	<fullname>Nintendo DS</fullname>
 	<path>~/.emulationstation/roms/nds</path>
 	<extension>.nds .NDS</extension>
-	<command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\desmume_libretro-future.dll "%ROM_RAW%"</command>
+	<command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\desmume_libretro.dll "%ROM_RAW%"</command>
 	<platform>nds</platform>
 	<theme>nds</theme>	
   </system>
