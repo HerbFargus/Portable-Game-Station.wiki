@@ -25,6 +25,7 @@ Console            | Core | Rom Folder | BIOS |
 | **Sega Mastersystem**| picodrive_libretro.dll | mastersystem
 | **Sega Gamegear** | genesis_plus_gx_libretro.dll | gamegear
 | **Sega SG-1000**| genesis_plus_gx_libretro.dll | sg-1000
+| **Sega Saturn** | yabause_libretro.dll | saturn | saturn_bios.bin
 | **Super Nintendo**| bnes_libretro.dll, bsnes_accuracy_libretro.dll,  bsnes_balanced_libretro.dll, bsnes_performance_libretro.dll, snes9x_libretro.dll, snes9x_next_libretro.dll| snes|
 | **Videopac/Odyssey2** |o2em_libretro.dll| videopac | o2rom.bin  
 | **Nintendo Virtualboy** | mednafen_vb_libretro.dll| vb|
