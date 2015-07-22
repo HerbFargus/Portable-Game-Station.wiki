@@ -32,7 +32,7 @@ Total Games Emulated: 3369 (includes clones etc..)
  
 Place your fba ROMS in
 ```shell
-\.emulationstation\roms\neogeo
+\.emulationstation\roms\fba
 ```
 
 ## BIOS
@@ -45,7 +45,7 @@ The BIOS needed for Neo Geo games is:
 
 place your BIOS in
 ```shell
-/home/pi/RetroPie/roms/fba
+\.emulationstation\roms\fba
 ```
 
 These are the contents of a verified working neogeo.zip BIOS file * Note that all the files may not be necessary
