@@ -12,7 +12,7 @@ _The Game Boy Advance is a 32 bit handheld video game console released by Ninten
 	<fullname>Game Boy Advance</fullname>
 	<path>~/.emulationstation/roms/gba</path>
 	<extension>.gba .GBA</extension>
-	<command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\vba_next_libretro.dll "%ROM_RAW%"</command>
+	<command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\mgba_libretro.dll "%ROM_RAW%"</command>
 	<platform>gba</platform>
 	<theme>gba</theme>
 </system>
