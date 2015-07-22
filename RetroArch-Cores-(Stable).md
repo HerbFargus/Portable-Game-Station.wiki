@@ -21,6 +21,7 @@ Console            | Core | Rom Folder | BIOS |
 | **PC Engine/TurboGrafx** |mednafen_pce_fast_libretro.dll, mednafen_supergrafx_libretro.dll| pcengine | syscard3.pce|
 | **PC-FX**        |mednafen_pcfx_libretro.dll| pcfx | pcfx.rom
 | **PlayStation 1** |mednafen_psx_libretro.dll| psx| scph5500.bin, scph5501.bin, scph5502.bin
+| **PSP**          |ppsspp_libretro.dll| psp | assets folder
 | **Scummvm**      | scummvm_libretro.dll| scummvm|
 | **Sega Genesis/Megadrive** | genesis_plus_gx_libretro.dll, picodrive_libretro.dll | megadrive or genesis|
 | **Sega 32X**| picodrive_libretro.dll | sega32x
