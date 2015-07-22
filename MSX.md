@@ -33,8 +33,6 @@ Place your bios files/folders in
 \.emulationstation\systems\retroarch\bios
 ```
 
-For Bluemsx you need the **Machines** and **Databases**
-
 ## ROMS
 Accepted File Extensions: **.rom .mx1 .mx2 .col .dsk**
 
@@ -46,3 +44,5 @@ Place your MSX ROMs in
 ## Controls
 
 Many games will have varying keyboard controls.
+
+Extra Notes: The original Bluemsx does support colecovision, but the retroarch port does not yet- it needs to be added into the core options in the code before it will work.
