@@ -35,7 +35,8 @@ Place scph5500.bin, scph5501.bin, scph5502.bin in
 ```
 \.emulationstation\systems\retroarch\bios
 ```
-(you can rename scph1001.bin and scph1002.bin to scph5501.bin, scph5502.bin respectively if you don't have scph5501.bin, scph5502.bin.
+you can rename scph1001.bin and scph1002.bin to scph5501.bin, scph5502.bin respectively if you don't have scph5501.bin, scph5502.bin.
+
 See table at the bottom for alternative BIOS options that may or may not work.
 
 Creating a cue file:
