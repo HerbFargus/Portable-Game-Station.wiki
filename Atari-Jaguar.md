@@ -5,10 +5,21 @@ _The Atari Jaguar was the first 64 bit video game console released in 1993. It w
 
 ***
 
-
 ## Emulator: [virtualjaguar-libretro](https://github.com/libretro/virtualjaguar-libretro) (Experimental)
 
-Note that this emulator is currently experimental and will need to be installed through the experimental menu in the setup script. On testing with RPi2 it is incredibly laggy and slow and experimental for a reason.
+## es_systems.cfg
+
+```
+ <system>
+    <name>atarijaguar</name>
+    <fullname>Atari Jaguar</fullname>
+    <path>~/.emulationstation/roms/atarijaguar</path>
+    <extension>.j64 .J64 .jag .JAG</extension>
+    <command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\virtualjaguar_libretro.dll "%ROM_RAW%"</command>
+    <platform>atarijaguar</platform>
+    <theme>atarijaguar</theme>
+  </system>
+```
 
 ## ROMS
 
