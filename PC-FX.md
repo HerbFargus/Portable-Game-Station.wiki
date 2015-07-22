@@ -19,18 +19,17 @@ _The PC-FX was a home video game console released only in Japan in 1994 by NEC. 
     <theme>pcfx</theme>
 </system>
 ```
-## BIOS
-Bios required: **pcfx.rom**
-
-Place your pcfx bios in
-```
-\.emulationstation\systems\retroarch\bios
-```
-
 ## ROMS
 Accepted File Extensions: **.bin .cue**
 
 Place your PC-FX roms in 
 ```
 \.emulationstation\roms\pcfx
+```
+## BIOS
+Bios required: **pcfx.rom**
+
+Place your pcfx bios in
+```
+\.emulationstation\systems\retroarch\bios
 ```
