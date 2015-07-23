@@ -32,7 +32,7 @@ The BIOS file needed is **saturn_bios.bin**
 
 Place your BIOS in
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
 
 ## Controls
