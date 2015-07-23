@@ -49,5 +49,5 @@ There are 5 main BIOS needed for the Atari800 emulator:
 
 Place these files in
 ```shell
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
