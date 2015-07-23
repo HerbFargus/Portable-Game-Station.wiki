@@ -30,7 +30,7 @@ The BIOS file necessary is called: **lynxboot.img**
 
 Place your the lynxboot.img file in 
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
 ## Controls
 
