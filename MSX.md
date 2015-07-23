@@ -50,7 +50,7 @@ You need the **Machines** and **Databases** folders- you get them by downloading
 
 Place your bios files/folders in
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
 
 ## Controls
