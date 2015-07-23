@@ -31,5 +31,5 @@ Bios required: **pcfx.rom**
 
 Place your pcfx bios in
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
