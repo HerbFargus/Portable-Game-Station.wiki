@@ -31,7 +31,7 @@ The Game Boy Advance requires a BIOS called **gba_bios.bin**
 
 Place the BIOS in
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
 
 ## Controls
