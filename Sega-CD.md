@@ -36,7 +36,7 @@ For the Genesis-Plus-GX core you need to rename the US bios above to: **bios_CD_
 
 Place this BIOS file in
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
 BIOS files that may also work are: eu_mcd1_9210.bin, jp_mcd1_9112.bin (Europe and Japan respectively)
 
