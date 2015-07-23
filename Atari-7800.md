@@ -30,7 +30,7 @@ This BIOS is optional if you want the Atari Logo at the beginning of games, othe
 
 Place your Atari 7800 BIOS in
 ```
-\.emulationstation\systems\retroarch\bios\7800 BIOS (U).rom
+\.emulationstation\systems\retroarch\content\7800 BIOS (U).rom
 ```
 Note: if this BIOS is enabled, PAL ROMs will not work so use it accordingly.
 
