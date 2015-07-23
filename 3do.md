@@ -31,7 +31,7 @@ The file needed is **panafz10.bin**
 
 Place your panafz10.bin BIOS file in
 ```
-\.emulationstation\systems\retroarch\bios
+\.emulationstation\systems\retroarch\content
 ```
 ## Controls
 
