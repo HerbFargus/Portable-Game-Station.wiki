@@ -17,6 +17,7 @@ _The Nintendo Gamecube is a home video game system that was released by Nintendo
 	<theme>gc</theme>	
   </system>
 ```
+note if you have spaces in your username you will need to install the emulators somewhere where the path won't have spaces for example `C:\emulators\dolphin\Dolphin.exe -e "%ROM_RAW%"`
 ## ROMS
 
 Accepted File Extensions: **.gcm**
