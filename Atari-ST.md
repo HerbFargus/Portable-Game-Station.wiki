@@ -8,13 +8,13 @@ Much of the emulation for later models, such as the Falcon, is still experimenta
 ## es_systems.cfg
 ```
 <system>
-    <name>atariststefalcon</name>
+    <name>atarist</name>
     <fullname>Atari ST, STE, Falcon</fullname>
-    <path>~/.emulationstation/roms/atariststefalcon</path>
+    <path>~/.emulationstation/roms/atarist</path>
     <extension>.st, .stx, .img, .rom</extension>
     <command>%HOMEPATH%\.emulationstation\systems\retroarch\retroarch.exe -L %HOMEPATH%\.emulationstation\systems\retroarch\cores\hatari_libretro.dll "%ROM_RAW%"</command>
-    <platform>atariststefalcon</platform> 
-    <theme>atariststefalcon</theme>
+    <platform>atarist</platform> 
+    <theme>atarist</theme>
   </system>
 ```
 
