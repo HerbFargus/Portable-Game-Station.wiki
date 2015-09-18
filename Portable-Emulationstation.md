@@ -45,6 +45,7 @@ Once you have retroarch downloaded you'll create a folder
 ```
 I:\emulationstation\.emulationstation\systems\retroarch
 ``` 
+(Note that the I:\ can be any letter value and it may vary for your setup.)
 
 and extract retroarch into that folder.
 
@@ -501,3 +502,5 @@ The rom folder name will correspond to the paths that you choose for the es_syst
 <path>~\.emulationstation\roms\snes</path>
 ```
 you create a snes folder in the roms folder, and that is where you will put your snes games.
+
+When launching emulationstation you need to be sure to choose the launch portable.bat otherwise it won't work.
