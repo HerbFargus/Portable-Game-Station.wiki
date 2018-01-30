@@ -71,6 +71,8 @@ Freddi Fish 5
 
 MD5 sums from source code respectively:
 
+https://github.com/scummvm/scummvm/blob/master/devtools/scumm-md5.txt
+
 ```
 { "2f7583da072d027057983c43bb3fa53f", "spyfox", "HE 100", "", 49742, Common::EN_GRB, Common::kPlatformWii },
 { "19bf6938a94698296bcb0c99c31c91a7", "spyfox2", "", "Demo", -1, Common::EN_GRB, Common::kPlatformWindows },
